@@ -6,11 +6,15 @@ SeuratViewer is an R-Shiny based website for viewing single cell RNA-Seq data an
 
 The input for this website is the Seurat object saved as an RData/RDS object.SeuratViewer reads in the expression data, sample data, feature annotation, dimensionality reduction/ clustering, and marker gene information and enables users to view and interact with their single-cell RNAseq data. The website also provides additional functionalities such as performing differential expression analysis and trajectory analysis, downloading plots and looking at ligand-receptor interactions.
 
+### Dimensionality Reduction and Clustering
 
-![Screenshot1](https://www.dropbox.com/s/6ji04zxpb7z7v6h/Screen%20Shot%201.png?dl=0)
+![Screenshot1](https://github.com/bapoorva/scrnabrowser/blob/master/Screen%20Shot%202019-11-08%20at%203.32.57%20PM.png)
 
-![Screenshot2](https://www.dropbox.com/s/6ji04zxpb7z7v6h/Screen%20Shot%201.png?dl=0)
+### Differential Expression
+![Screenshot2](https://github.com/bapoorva/scrnabrowser/blob/master/Screen%20Shot%202019-11-08%20at%203.35.00%20PM.png)
 
-![Screenshot3](https://www.dropbox.com/s/vz9iw6oh1vr4k5g/Screen%20Shot%204png?dl=0)
+### Heatmap
+![Screenshot3](https://github.com/bapoorva/scrnabrowser/blob/master/Screen%20Shot%202019-11-08%20at%203.25.24%20PM.png)
 
-![ScreenShot4](https://www.dropbox.com/s/srvduqy2y8iyiig/Screen%20Shot%205.png?dl=0)
+### Ligand-Receptor Interaction network
+![ScreenShot4](https://github.com/bapoorva/scrnabrowser/blob/master/Screen%20Shot%202019-11-08%20at%203.27.31%20PM.png)
